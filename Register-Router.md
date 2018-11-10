@@ -16,7 +16,7 @@ Once you’ve implemented register correctly, you should be able to register for
 # Pseudocode:
 Display form<br/>
 * Borrow from login.html<br/>
-> register.html was created based on login.html
+> [register.html](https://github.com/thanhxtruong/CS50-Finance/blob/master/finance/templates/register.html) was created based on login.html
 * Need to add a pw confirmation field<br/>
 * Retrieve form submission data via POST request<br/>
 * HTML Template: <input name="name" .../><br/>
