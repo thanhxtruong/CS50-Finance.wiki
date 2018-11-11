@@ -35,8 +35,9 @@ Once you’ve implemented `buy` correctly, you should be able to see users' purc
         * `SELECT cash from users WHERE id = ##`<br/>
         * if `cash` exceeds the total of `price` x `shares`, then buy the stock and update user's portfolio<br/>
         * new SQL table<br/>
-            * who bought what at what price and when
-    * buying more of the same stock
+            * who bought what at what price and when<br/>
+            * "symbol" and "shares" columns will need to be added to the "users" table for later use in the index.html<br/>
+    * buying more of the same stock<br/>
 * Update cash<br/> 
     * cash is stored in the "users" table<br/>
     * `UPDATE users SET cash = cash - price*shares WHERE id = ###`<br/>
